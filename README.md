@@ -31,7 +31,7 @@ Official, zero-dependency TypeScript and Node.js SDK for **[AutoMarketAPI](https
 ## Installation
 
 ```bash
-npm install automarketapi
+npm install github:AutoMarketApi/automarketapi-js
 ```
 
 Requires **Node.js 18+** (or any runtime with standard `fetch`, `URL`, and `AbortController`).
